@@ -1,0 +1,21 @@
+:root {
+  --ground: #07080a;
+  --ground-2: #0c0e12;
+  --glass: rgba(255, 255, 255, 0.06);
+  --glass-strong: rgba(255, 255, 255, 0.08);
+  --line: rgba(255, 255, 255, 0.12);
+  --line-soft: rgba(255, 255, 255, 0.08);
+  --text: #e8e4dc;
+  --muted: #9a958c;
+  --accent: #c4b49a;
+  --jade: #8a9a86;
+  --danger: #b56a5c;
+  --hp: #b56a5c;
+  --stamina: #8a9a86;
+  --mana: #7d8ea3;
+  --xp: #c4b49a;
+  --shadow: 0 18px 48px rgba(0, 0, 0, 0.45);
+  --radius: 24px;
+  --display: "Cinzel", "Times New Roman", serif;
+  --body: "Source Sans 3", "Segoe UI", sans-serif;
+}
